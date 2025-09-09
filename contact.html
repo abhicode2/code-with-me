@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Contact Form</title>
+    <link rel="stylesheet" href="contact.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="form-header">
+            <h1>Portfolio Application Form</h1>
+            <p class="header-text">Please fill out this form to create your personalized portfolio. Your information will help us showcase your skills and achievements effectively.</p>
+        </div>
+
+        <form class="contact-form" action="https://formspree.io/f/mdkgwkow" method="POST">
+            <h2>Contact Information</h2>
+            
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number</label>
+                    <input type="tel" id="mobile" pattern="[0-9]{10}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" min="15" max="100" required>
+                </div>
+            </div>
+
+            <h3>Educational Details</h3>
+            
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="college">College Name</label>
+                    <input type="text" id="college">
+                </div>
+
+                <div class="form-group">
+                    <label for="school">School Name</label>
+                    <input type="text" id="school" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="tenth">10th Percentage</label>
+                    <input type="number" id="tenth" step="0.01" min="0" max="100" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="twelfth">12th Percentage</label>
+                    <input type="number" id="twelfth" step="0.01" min="0" max="100" required>
+                </div>
+            </div>
+
+            <!-- Add after the educational details section -->
+            <div class="form-group full-width">
+                <label for="college-subject">College Subjects/Stream</label>
+                <input type="text" id="college-subject" placeholder="e.g., Computer Science, Arts, Commerce" required>
+            </div>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="school-subject">School Subjects</label>
+                    <input type="text" id="school-subject" placeholder="e.g., Science, Mathematics" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="medium">Medium of Instruction</label>
+                    <select id="medium" required>
+                        <option value="">Select Medium</option>
+                        <option value="english">English</option>
+                        <option value="hindi">Hindi</option>
+                        <option value="both">Both English & Hindi</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="form-group full-width">
+                <label for="address">Complete Address</label>
+                <textarea id="address" rows="3" required></textarea>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="photo">Upload Photo</label>
+                <input type="file" id="photo" accept="image/*" required>
+                <div class="photo-preview"></div>
+            </div>
+
+            <!-- Add this section before the submit button -->
+            <div class="skills-section">
+                <h3>Skills & Expertise</h3>
+                
+                <div class="form-group full-width">
+                    <label for="technical-skills">Technical Skills</label>
+                    <textarea id="technical-skills" rows="3" placeholder="List your programming languages, tools, frameworks, etc."></textarea>
+                </div>
+            
+                <div class="form-group full-width">
+                    <label for="soft-skills">Soft Skills</label>
+                    <textarea id="soft-skills" rows="3" placeholder="Communication, leadership, teamwork, etc."></textarea>
+                </div>
+            
+                <div class="form-group full-width">
+                    <label for="achievements">Achievements & Projects</label>
+                    <textarea id="achievements" rows="4" placeholder="Describe your notable projects, certifications, and achievements"></textarea>
+                </div>
+            
+                <div class="form-group full-width">
+                    <label for="interests">Interests & Hobbies</label>
+                    <textarea id="interests" rows="2" placeholder="Share your professional interests and hobbies"></textarea>
+                </div>
+            </div>
+            
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
